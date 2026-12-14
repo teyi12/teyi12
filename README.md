@@ -1,52 +1,49 @@
 # Teyi Guillaume Lawson-Somadje
 
-**Fachinformatiker für Anwendungsentwicklung · Junior Python-/Django-Entwickler**
+**Full Stack Web Developer & Software Engineer · Python / Django / Bootstrap**
 
-Ich entwickle Webanwendungen mit Python, Django und Bootstrap. Meine Umschulung bei SRH Offenburg habe ich im Januar 2025 abgeschlossen. Während meines IT-Praktikums bei Janoschka in Kippenheim habe ich ein E-Commerce-Tool geplant und umgesetzt.
+Ich entwickle Webanwendungen, E-Commerce-Lösungen und digitale Produkte — von der Datenbank bis zur responsiven Oberfläche, mehrsprachig (FR/EN/DE) und in Produktion betrieben.
 
-Ich suche eine Einstiegsposition in der Software- oder Webentwicklung, in der ich meine Kenntnisse einbringen und im Team weiterentwickeln kann.
+🌍 **Portfolio:** https://portfolio.teysomadj.com
+📄 **Lebenslauf:** https://teyi12.github.io/mein-lebenslauf/
+📍 Lahr/Schwarzwald, Deutschland
 
-📍 Lahr/Schwarzwald, Baden-Württemberg
+## Projekte in Produktion
 
-## Technologien und Arbeitsweise
+### [Élan](https://elan.teysomadj.com) · [Code](https://github.com/teyi12/elan)
+Kreatives Studio mit redaktionellem Kalender und Multikanal-Veröffentlichung (u. a. YouTube), inklusive Google-Anbindung, automatisierten Tests und Deployment auf Hostinger (Node.js/MySQL).
 
-- **Backend:** Python, Django
-- **Frontend:** HTML, CSS, Bootstrap, JavaScript
-- **Datenbanken:** SQL, MySQL, PostgreSQL
-- **Versionsverwaltung:** Git, GitHub, Branches und Pull Requests
-- **Qualität:** automatisierte Django-Tests, rollenbasierte Zugriffsrechte, responsive Oberflächen
-- **Deployment-Erfahrung:** Render und Cloudinary
+### [TaskFlow Pro](https://taskflow-preproduction-frankfurt.onrender.com)
+Persönliches Produktivitäts-Dashboard: Projekte, Aufgaben nach Frist und Priorität, Einladungen, Abrechnung, mehrsprachige Oberfläche mit Hell-/Dunkelmodus. Python/Django, auf Render deployed.
 
-## Ausgewählte Projekte
+### [Teyilawson](https://my-blog-qexz.onrender.com) · [Code](https://github.com/teyi12/my_blog)
+Mehrsprachiges Django-Blog- und Shop-System rund um KI, Reisen und nachhaltigen Konsum: Artikel- und Produktverwaltung, Warenkorb, Stripe-Checkout, geschützte digitale Downloads, PostgreSQL, Cloudinary.
 
-### [Django Blog & Shop](https://github.com/teyi12/my_blog)
+### [Arachno](https://arachno.teysomadj.com)
+Echtzeit-Multiplayer-Browserspiel mit Node.js, Express und Socket.IO — Räume, Synchronisation und Deployment auf Hostinger.
 
-Persönliches Entwicklungsprojekt mit Artikel- und Produktverwaltung, Warenkorb, Bestellabläufen und geschützten Premium-Inhalten. Mehrsprachige Oberflächen sowie praktische Erfahrung mit PostgreSQL und Deployment.
+### [Portfolio](https://portfolio.teysomadj.com) · [Code](https://github.com/teyi12/portfolio-teysomadje)
+Dreisprachiges Portfolio (FR/EN/DE) mit Projekten, Lebenslauf-Download und Kontaktformular.
 
-**Technologien:** Python, Django, Bootstrap, PostgreSQL.
+## Technologien
 
-### TaskFlow Pro
-
-Persönliches Entwicklungsprojekt zur Zusammenarbeit in Teams: Workspaces, Rollen und Berechtigungen, Kanban-Boards, Aufgabenkommentare und Aktivitätsverlauf. Weiterentwicklung mit automatisierten Tests und Verbesserungen an responsiven Oberflächen und Barrierefreiheit.
-
-**Technologien:** Python, Django, Bootstrap, JavaScript.
-
-*Der Quellcode liegt derzeit in einem privaten Repository.*
-
-### [Lebenslauf](https://teyi12.github.io/mein-lebenslauf/)
-
-Mein beruflicher Werdegang und meine Projekte als responsive Website mit HTML und CSS.
+- **Backend:** Python, Django, Django REST Framework, Node.js, Express
+- **Frontend:** HTML5, CSS3, Bootstrap 5, JavaScript
+- **Datenbanken:** PostgreSQL, MySQL, SQLite
+- **Tools & Deployment:** Git/GitHub, Docker, Render, Hostinger, Cloudinary, Stripe
+- **Arbeitsweise:** automatisierte Tests, rollenbasierte Zugriffsrechte, responsive Oberflächen, Sicherheitsupdates und verifizierte Deployments
 
 ## Beruflicher Hintergrund
 
-- **09/2022–01/2025:** Umschulung zum Fachinformatiker für Anwendungsentwicklung, SRH Offenburg.
-- **09/2024–01/2025:** IT-Praktikum bei Janoschka, Kippenheim – Entwicklung eines E-Commerce-Tools.
-- Frühere Berufserfahrung in der Logistik bei Schaeffler Technologies in Lahr.
+- **09/2022–01/2025:** Umschulung zum Fachinformatiker für Anwendungsentwicklung, SRH Offenburg
+- **09/2024–01/2025:** IT-Praktikum bei Janoschka, Kippenheim — Planung und Umsetzung eines E-Commerce-Tools
+- Frühere Berufserfahrung in der Logistik bei Schaeffler Technologies in Lahr
 
 ## Kontakt
 
 - [LinkedIn](https://www.linkedin.com/in/teyi-guillaume-lawson-somadje-5706a4193/)
+- [Portfolio](https://portfolio.teysomadj.com)
 - [Lebenslauf online](https://teyi12.github.io/mein-lebenslauf/)
-- [E-Mail](mailto:teyi1@yahoo.de)
+- [E-Mail](mailto:teyi9lawson9@gmail.com)
 
-**Sprachen:** Deutsch B2 · Französisch (Muttersprache) · Englisch (gute Kenntnisse).
+**Sprachen:** Französisch (Muttersprache) · Deutsch B2 · Englisch (gute Kenntnisse)
